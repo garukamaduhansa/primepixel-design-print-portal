@@ -1,0 +1,2 @@
+-- PrimePixel MySQL database setup
+-- Add database, tables, indexes, and initial data here.
