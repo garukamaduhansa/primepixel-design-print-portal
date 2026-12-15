@@ -53,11 +53,6 @@
 5. **Run the app:** Visit `http://localhost/primepixel/index.php` in your browser.
 
 ---
-
-## 🔐 Security Note Before Publishing
-
-> ⚠️ **Important:** Before pushing this repository publicly to GitHub, move hardcoded credentials and security codes (such as `ADMIN_SECURITY_CODE` and default seed credentials) into environment variables or a non-committed local config file, and ensure `uploads/` permissions are properly restricted for production.
-
 ---
 
 ## 👨‍💻 Author
