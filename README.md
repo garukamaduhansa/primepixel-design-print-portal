@@ -44,6 +44,18 @@
 
 ---
 
+---
+
+## 🖼️ Screenshots
+
+| Storefront & Hero | Digital Printing Calculator |
+| :---: | :---: |
+| ![Storefront Hero](screenshots/home-hero.png) | ![Printing Calculator](screenshots/print-calculator.png) |
+
+| My Orders & Contact | Admin Control Center |
+| :---: | :---: |
+| ![My Orders & Contact](screenshots/my-orders-contact.png) | ![Admin Panel](screenshots/admin-panel.png) |
+
 ## 🚀 Local Setup (XAMPP)
 
 1. **Clone or copy the project** into your XAMPP `htdocs` folder (for example, `htdocs/primepixel`).
